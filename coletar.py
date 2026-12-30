@@ -123,8 +123,14 @@ def rodar_apify(ator, entrada, maximo, teto):
         run = pedir(f"https://api.apify.com/v2/actor-runs/{run['id']}?waitForFinish=30", None, cab)["data"]
     if run["status"] != "SUCCEEDED":
         avisos.append(f"Apify {ator}: terminou como {run['status']}")
-    custo = run.get("usageTotalUsd") or 0
+    time.sleep(12)  # o custo final demora alguns segundos para aparecer
+    custo = pedir(f"https://api.apify.com/v2/actor-runs/{run['id']}", None, cab)["data"].get("usageTotalUsd") or 0
     return pedir(f"https://api.apify.com/v2/datasets/{run['defaultDatasetId']}/items?clean=1", None, cab), custo
+
+
+def gasto_do_mes():
+    return pedir("https://api.apify.com/v2/users/me/limits", None,
+                 {"Authorization": "Bearer " + APIFY})["data"]["current"]["monthlyUsageUsd"]
 
 
 def rodizio(lista, n):
@@ -255,6 +261,10 @@ def principal():
             avisos.append(f"{nome} não coletado: falta o segredo APIFY_TOKEN")
             continue
         try:
+            usado = gasto_do_mes()
+            if usado >= CFG["parar_com_dolar_no_mes"]:
+                avisos.append(f"{nome} não coletado: crédito do mês quase no fim (US$ {usado:.2f})")
+                continue
             achados, gasto = coletar()
             nicho += achados
             custo += gasto
