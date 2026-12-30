@@ -32,9 +32,21 @@ def pedir(url, corpo=None, cabecalhos=None, espera=60):
 
 
 def falhou(fonte, erro):
-    # Só tipo e código: a URL do YouTube leva a chave e o registro é público.
-    codigo = getattr(erro, "code", "")
-    avisos.append(f"{fonte}: {type(erro).__name__} {codigo}".strip())
+    # Nunca a URL: a do YouTube leva a chave e este registro é público.
+    motivo = ""
+    if hasattr(erro, "read"):
+        try:
+            e = json.loads(erro.read())["error"]
+            motivo = f"{e.get('type') or e.get('status') or ''} {e.get('message') or ''}"
+            motivo += " " + " ".join(d["reason"] for d in e.get("details", []) if "reason" in d)
+            for chave in (APIFY, YT_KEY):
+                motivo = motivo.replace(chave, "***") if chave else motivo
+            motivo = re.sub(r"https?://\S+|\d{9,}", "...", motivo)[:260]
+        except Exception:
+            pass
+    aviso = f"{fonte}: {type(erro).__name__} {getattr(erro, 'code', '')} {motivo}".strip()
+    if aviso not in avisos:
+        avisos.append(aviso)
 
 
 def dia(ts):
