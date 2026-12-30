@@ -1,10 +1,9 @@
 # Coleta de 2026-12-30
 
-Gerada em 2026-12-30T11:48-03:00. Custo no Apify: US$ 0.0054.
+Gerada em 2026-12-30T11:49-03:00. Custo no Apify: US$ 0.0769.
 `?` = a fonte não informou. `~` = data aproximada.
 
 ## Avisos
-- TikTok: HTTPError 400 max-total-charge-usd-below-minimum Maximum cost per run is less than the allowed minimum of $0.50
 - API do YouTube: HTTPError 403 PERMISSION_DENIED Permission denied on the service. ACCESS_DENIED
 
 ## 1. Nicho de mecânica
@@ -13,39 +12,37 @@ Gerada em 2026-12-30T11:48-03:00. Custo no Apify: US$ 0.0054.
 |---|---|---|---|---|---|---|---|
 | sim | YouTube | They never made a V12 F40, so I am doing it myself // The engine is mounted! | StanceWorks | 587311 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=VzD5Vh8UtWo |
 | sim | YouTube | Is Driving Too Gently Killing Your Engine? Engineering Explains | Engenharia Mecanica Explicada | 132201 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=afrF1olIJk8 |
-| sim | YouTube | Como funciona o CÂMBIO AUTOMÁTICO? Veja por dentro em 3D | Carro de Vidro | 87560 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=dAbdvn3teZY |
+| sim | YouTube | Como funciona o CÂMBIO AUTOMÁTICO? Veja por dentro em 3D | Carro de Vidro | 87569 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=dAbdvn3teZY |
 | sim | YouTube | Elon Musk Just Revealed a Shocking Technology That Could End Traditional Car Brakes! | Nature Mystery | 6385 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=K8KWku9NVqI |
 | sim | YouTube | Dá para trocar de marcha SEM pisar na embreagem? Veja o câmbio por dentro em 3D | Destampei | 5921 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=m20wcEs0A8A |
 | sim | YouTube | How a Toyota Hybrid Actually Works Without Shifting Gears, Made Simple (3D Animation) | Cog & Time | 4874 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=aKROkwN_vJQ |
-| sim | YouTube | How an Automatic Transmission Works (3D Animation) | Nejmes.creative | 3916 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=RkSoL6bjFIU |
-| sim | YouTube | MANUAL TRANSMISSION / What REALLY Happens When You Change Gear (3D Animation) | TheRevMatching | 3087 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=POxU3nDyobI |
+| sim | YouTube | How an Automatic Transmission Works (3D Animation) | Nejmes.creative | 3952 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=RkSoL6bjFIU |
+| sim | YouTube | MANUAL TRANSMISSION / What REALLY Happens When You Change Gear (3D Animation) | TheRevMatching | 3066 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=POxU3nDyobI |
 | sim | YouTube | The End of Car Brakes as We Know Them | Creative Own Explainer | 2974 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=dGNOA-u0dXM |
 | sim | YouTube | How a Toyota Hybrid Works: One Gear Set Replaces the Gearbox (3D) | Part by Part 3D | 2680 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=gjG9MRqyBAU |
-| sim | YouTube | China is revolutionizing car suspension: here's how it works | Mundo Sin Occidente | 1688 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=6doZnJ1oqSc |
-| sim | YouTube | This Gearbox Never Shifts: How Hybrid Cars Work | Aldousverse | 1471 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=j2vYGQrS9FM |
+| sim | YouTube | China is revolutionizing car suspension: here's how it works | Mundo Sin Occidente | 1691 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=6doZnJ1oqSc |
+| sim | YouTube | This Gearbox Never Shifts: How Hybrid Cars Work | Aldousverse | 1484 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=j2vYGQrS9FM |
 | sim | YouTube | The Truth About Shifting Gears (It’s Not What You Think) | Tiny Machinery | 1071 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=0xsr4ZCJFOI |
-| sim | YouTube | Finally, It's Clear How an Automatic Transmission Works (3D Animation) | Truck Navigator | 1003 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=W6Jh4S2GIxM |
-| sim | YouTube | What Happens Inside Your Engine in 1 Second (3D Animation) | TheRevMatching | 974 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=WV9e8eE824U |
+| sim | YouTube | Finally, It's Clear How an Automatic Transmission Works (3D Animation) | Truck Navigator | 1006 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=W6Jh4S2GIxM |
+| sim | YouTube | What Happens Inside Your Engine in 1 Second (3D Animation) | TheRevMatching | 973 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=WV9e8eE824U |
 | sim | YouTube | Câmbio automático: 13 coisas que você faz e estragam ele (em 3D) | Por Dentro 3D | 913 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=Mn45ldBBOPI |
 | sim | YouTube | Sheru Bhai Buys a Luxury Car With No Brakes 😂 / Full Hindi Animated Movie/ COCORA #COCORA #sherubhai | COCORA | 906 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=9Jdl03VXfhc |
-| sim | YouTube | How Your Car Engine Works, From the Inside | Café com Dúvida  | 901 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=eT-6L-xU0v4 |
-| sim | YouTube | The Definitive Guide to Land Rover Air Suspension #rangerover #airsuspension #eas #landrover | shedlock2000 | 884 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=2VNYCYT3N6o |
+| sim | YouTube | How Your Car Engine Works, From the Inside | Café com Dúvida  | 904 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=eT-6L-xU0v4 |
+| sim | YouTube | The Definitive Guide to Land Rover Air Suspension #rangerover #airsuspension #eas #landrover | shedlock2000 | 878 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=2VNYCYT3N6o |
 | sim | YouTube | Como o motor respira: sensor MAF, MAP e borboleta em 3D | No.1 Tuning | 781 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=gcHNWSAbRqY |
-| sim | YouTube | How a 700 HP Rotary Engine Actually Works (3D Animation) | Built Beyond Imagination | 765 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=njkkWHqhKzY |
 | sim | YouTube | Como Funciona o Câmbio de um Carro? (Animação 3D) | Desmontorama | 552 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=Nz217vcoGhY |
-| sim | YouTube | How a Gearbox Actually Works (3D Animation) | Exploded Auto | 477 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=tFg6Psg182k |
+| sim | YouTube | How a Gearbox Actually Works (3D Animation) | Exploded Auto | 481 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=tFg6Psg182k |
 | sim | YouTube | ABS பிரேக் எப்படி வேலை செய்கிறது? / How ABS Brake Works in Tamil with 3D Animation | Simple Mechanics Tamil | 453 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=jIXHclXw6is |
-| sim | YouTube | Inside the SSC Tuatara Engine: How 1,750 HP Is Actually Made (3D Animation) | Sirr Explains | 446 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=pFdpFPKwpMA |
-| sim | YouTube | Your Car's Brakes Are Smarter Than You Think | Pixvo | 416 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=pbc9w3LIg70 |
+| sim | YouTube | Inside the SSC Tuatara Engine: How 1,750 HP Is Actually Made (3D Animation) | Sirr Explains | 449 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=pFdpFPKwpMA |
+| sim | YouTube | Your Car's Brakes Are Smarter Than You Think | Pixvo | 441 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=pbc9w3LIg70 |
 | sim | YouTube | How Automatic Transmissions Actually Work (3D Animation) | Curiosity Engineered | 353 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=nwchVIn_Woc |
 | sim | YouTube | China's NEW Car Technology Is Making Traditional Suspension OBSOLETE! 🇨🇳 | Knowledge Panel  | 351 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=LW7b4RPhIbo |
-| sim | YouTube | How a Car Engine Actually Works (3D Animation) | Machinery Unmasked | 350 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=twUaV1lZ5es |
+| sim | YouTube | How a Car Engine Actually Works (3D Animation) | Machinery Unmasked | 349 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=twUaV1lZ5es |
 | sim | YouTube | How Bike ABS Works Explained / MechExplained | MechExplained | 331 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=6Yj7wNLieFQ |
 | sim | YouTube | Does Stop-Start Damage Your Engine? The Real Cost Explained in 3D | Victor Trifonov | 326 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=OlPZ4nRIiNU |
 | sim | YouTube | Não Desça a Serra no D: Este Carro Ficou Sem Freio | Porta-Luvas | 262 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=JK2EjhCeVmc |
 | sim | YouTube | Why Your Brakes Can Suddenly Stop Working (3D Animation) | Cutaway Drive. | 240 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=UlXTszEHTH8 |
 | sim | YouTube | COMO FUNCIONA UM MOTOR AUTOMOTIVO? | Indústria 4.0 | 217 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=mcZT7PusEmI |
-| sim | YouTube | Como o motor do seu carro realmente funciona | Código Torque | 214 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=j-Jp8POBCpU |
 | sim | YouTube | How a manual gearbox works inside (3D animation) | Engrenô | 198 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=Y1ubm6YhGzA |
 | sim | YouTube | How a Differential Works (3D): Why Wheels Turn at Different Speeds | Cogs Explained | 177 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=CxUfNe2ibdk |
 | sim | YouTube | How Car Brakes Actually Work, Cut Open (3D Animation) | Mecha slice | 159 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=ueuUPNOmpRI |
@@ -55,35 +52,43 @@ Gerada em 2026-12-30T11:48-03:00. Custo no Apify: US$ 0.0054.
 | sim | YouTube | How a Car Engine Works (3D Animation) / What Pulls This Piston Down? | Tesselore | 96 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=8AuLhf_qZRE |
 | sim | YouTube | How Suspension Works: Why Your Car Doesn't Bounce Like a Ball | Anatomía del Motor en 3D | 92 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=LsDblMGpOgU |
 | sim | YouTube | How Car Brakes Work: One Foot Stops a Whole Car?! (3D Animation) | Tohiriy Auto | 83 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=rUCLs0RaR4Q |
-| sim | YouTube | Why Your Car Needs So Many Gears (3D Animation) | Tech Revealed 3D | 81 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=VoeHugUPkcQ |
 | sim | YouTube | How a Car Engine Really Works (3D Animation) | Technology Explained | 80 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=xVzj2lxzK8I |
-| sim | YouTube | How an Automatic Transmission Works, One Piece at a Time / 3D Animation | Moving Parts 3D | 75 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=cAu64jDIyf8 |
+| sim | YouTube | How an Automatic Transmission Works, One Piece at a Time / 3D Animation | Moving Parts 3D | 80 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=cAu64jDIyf8 |
+| sim | YouTube | How a Manual Transmission Actually Works (3D Animation) | Tech Revealed 3D | 77 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=VoeHugUPkcQ |
 | sim | YouTube | A Car Engine Explained: From Start to Finish! | Karrs | 67 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=SFXI-GoKGxI |
-| sim | YouTube | O Segredo do Amortecedor Que Trava o Óleo em 1 ms | X-Ray Engineering | 63 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=Pzkam7SvAA4 |
+| sim | YouTube | 132 °C Sem Espuma: O Amortecedor de Óleo Sólido | X-Ray Engineering | 63 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=Pzkam7SvAA4 |
 | sim | YouTube | How a Car Suspension Works – Smooth Ride Secret / 3D Explained | AUTO MECHANIC HUB | 59 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=03he5HnbWR4 |
+| sim | YouTube | Manual vs Automatic Transmission: Which Is Faster and Why? | EasyFix | 57 | ? | ~2026-12-30 | https://www.youtube.com/watch?v=_iLA5opMkzc |
 | sim | YouTube | How a Manual Transmission Works: Inside the Gearbox in 3D | Insidoria Academy | 54 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=fBdRYASclkU |
-| sim | YouTube | Manual vs Automatic Transmission: Which Is Faster and Why? | EasyFix | 53 | ? | ~2026-12-30 | https://www.youtube.com/watch?v=_iLA5opMkzc |
 | sim | YouTube | How a Car Engine Works? | The Story Underneath | 52 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=DylyybrxLU0 |
+| sim | YouTube | How a Car Engine Works (3D Animation) | Shell Off 3D | 52 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=4OXV1DZCwCQ |
+| sim | YouTube | How a Gearbox Works: We Cut a Manual Transmission in Half | Talenter | 51 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=8m9CQuynt4U |
 | sim | YouTube | Motor de carro: como funciona por dentro? | Abre Pra Ver | 47 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=khc0EhtAja0 |
-| sim | YouTube | How a Gearbox Works: We Cut a Manual Transmission in Half | Talenter | 46 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=8m9CQuynt4U |
 | sim | YouTube | How Car Suspension Works in 3D: Springs, Shock Absorbers & Active Control! / Ep 9 | KendraPal  | 41 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=QVJJLHhD-CI |
 | sim | YouTube | What Really Happens Inside Your Car When You Slam on the Brakes? | TechFiendX | 38 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=3TzF0PINQI8 |
 | sim | YouTube | Suspensão de carro grande em elétrico de entrada? EX2, Dolphin Mini e Spark EUV na ficha completa | O Mundo Fora De Controle  | 33 | ? | ~2026-12-29 | https://www.youtube.com/watch?v=vnkx8-CjLBY |
 | sim | YouTube | How Brakes Work / How It Works (3D Animation) | Exploded 3D | 28 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=Nk9ABwL0rCs |
 | sim | YouTube | How Suspension Works: Why Your Coffee Stays in the Cup (3D) | Insidoria Academy | 24 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=hrUMw_PuRrs |
-| sim | Instagram | How does a Bugatti W16 work? 💥 Two narrow V8s on one crankshaft. 🎮 PLAY THIS EXACT GAME: W16 LAB, link in bio. | 8bitengineering | 217538 | 62 | 2026-12-29 | https://www.instagram.com/p/DhiV1RoB99x/ |
-| sim | Instagram | Mustang V8 or Ferrari V8: which one sounds better? 👇 Pick a side. Both are V8s. At the same revs, both fire th | 8bitengineering | 212208 | 106 | 2026-12-28 | https://www.instagram.com/p/Dhf434xuGMq/ |
-| sim | Instagram | O START-STOP ESTRAGA O MOTOR? MITO OU VERDADE ⚡ Você para no sinal, o motor desliga sozinho e você corre para  | aicartech | 90501 | 64 | 2026-12-29 | https://www.instagram.com/p/DhiC51HInHu/ |
+| sim | YouTube | How a Car Engine Works, Cut Open in 3D | Machine Cutaways | 23 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=ogSed-Q8mLo |
+| sim | Instagram | How does a Bugatti W16 work? 💥 Two narrow V8s on one crankshaft. 🎮 PLAY THIS EXACT GAME: W16 LAB, link in bio. | 8bitengineering | 217771 | 62 | 2026-12-29 | https://www.instagram.com/p/DhiV1RoB99x/ |
+| sim | Instagram | Mustang V8 or Ferrari V8: which one sounds better? 👇 Pick a side. Both are V8s. At the same revs, both fire th | 8bitengineering | 212239 | 106 | 2026-12-28 | https://www.instagram.com/p/Dhf434xuGMq/ |
+| sim | Instagram | O START-STOP ESTRAGA O MOTOR? MITO OU VERDADE ⚡ Você para no sinal, o motor desliga sozinho e você corre para  | aicartech | 90529 | 66 | 2026-12-29 | https://www.instagram.com/p/DhiC51HInHu/ |
 | sim | Instagram | CORREIA DENTADA ARREBENTOU COM O CARRO ANDANDO: O QUE FAZER ⚠️ O motor apagou do nada na estrada, sem barulho  | aicartech | 28741 | 7 | 2026-12-25 | https://www.instagram.com/p/DhYyMKloUHk/ |
-| sim | Instagram | CARRO MORREU NO ALAGAMENTO: NUNCA DÊ A PARTIDA DE NOVO 🌧️ O motor apagou no meio da rua alagada? A primeira vo | aicartech | 18373 | 0 | 2026-12-26 | https://www.instagram.com/p/DhaNDMYIJ16/ |
+| sim | Instagram | CARRO MORREU NO ALAGAMENTO: NUNCA DÊ A PARTIDA DE NOVO 🌧️ O motor apagou no meio da rua alagada? A primeira vo | aicartech | 18374 | 0 | 2026-12-26 | https://www.instagram.com/p/DhaNDMYIJ16/ |
+| sim | TikTok | Pedal do freio tremendo é defeito? Numa freada forte, quase sempre é o freio ABS funcionando. Neste vídeo eu d | desenhaai.br | 665 | 0 | 2026-12-28 | https://www.tiktok.com/@desenhaai.br/video/7724464732966571272 |
+| sim | TikTok | asi funciona el sistema de frenos#shorts #reels #automotive #auto #mecanica #cuidatucoche #tipsdeautos | mecanicaparatodoos | 443 | 0 | 2026-12-27 | https://www.tiktok.com/@mecanicaparatodoos/video/7723842030874545416 |
+| sim | TikTok | ¿Cómo funcionan los frenos de tu coche? Pisas el pedal, el líquido de frenos lleva toda la fuerza hasta la pin | jc_garage2.0 | 276 | 0 | 2026-12-25 | https://www.tiktok.com/@jc_garage2.0/video/7722839047361531154 |
+| sim | TikTok | ¿Cómo sabe un coche automático cuándo cambiar de marcha, sin que toques nada? Sígueme para ver cómo funcionan  | quemuevelascosas | 261 | 0 | 2026-12-25 | https://www.tiktok.com/@quemuevelascosas/video/7723334380453645590 |
+| sim | TikTok | a simplified explanation on how a cars suspension works ⚙️\ud83d\udd27 #sierrastireshop #thebestinbaytown #sus | sierrasshopteam1 | 247 | 0 | 2026-12-29 | https://www.tiktok.com/@sierrasshopteam1/video/7724878999528230158 |
+| sim | TikTok | ¿Sabes cómo funcionan los frenos de tambor? \ud83d\ude97 Este sistema utiliza unas zapatas que presionan contr | autovoria | 81 | 0 | 2026-12-24 | https://www.tiktok.com/@autovoria/video/7712205783160605974 |
 
 ## 2. Recomendações
 
 ### Repositórios e skills
 Estrelas não provam segurança: ler o código antes de instalar.
 
-- (novo) [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) · 42322 estrelas · criado 2026-12-02 · licença MIT · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-- (novo) [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) · 7889 estrelas · criado 2026-12-06 · licença MIT · Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
+- (novo) [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) · 42324 estrelas · criado 2026-12-02 · licença MIT · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- (novo) [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) · 7890 estrelas · criado 2026-12-06 · licença MIT · Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
 - (novo) [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) · 1987 estrelas · criado 2026-12-12 · licença MIT · GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向取证、提示词反推、3级拆片档案、6语言HTML/PDF报告、高保真复刻标准、开源生态实时检索与纯代码动画导演
 - (novo) [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) · 1844 estrelas · criado 2026-12-03 · licença Apache-2.0 · Blender MCP, in Rust. 20x faster tool calls.
 - (novo) [anomalyco/baku](https://github.com/anomalyco/baku) · 1779 estrelas · criado 2026-12-08 · licença NOASSERTION · Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)
@@ -99,7 +104,7 @@ Estrelas não provam segurança: ler o código antes de instalar.
 - (novo) [lurkar/just-add-z](https://github.com/lurkar/just-add-z) · 305 estrelas · criado 2026-12-07 · licença MIT · A 3D workspace Claude drives from the chat: models from pictures, bones, animations, skill effects and game-ready exports. No Blender needed.
 - (novo) [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) · 303 estrelas · criado 2026-12-26 · licença Apache-2.0 · Hyperframes alternative, written in blood language, HTML to video engine, without a browser
 - (novo) [WinkLore/cartoon-shorts-kit](https://github.com/WinkLore/cartoon-shorts-kit) · 261 estrelas · criado 2026-12-12 · licença MIT · Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.
-- (novo) [Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes) · 249 estrelas · criado 2026-12-18 · licença Apache-2.0 · HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node.
+- (novo) [Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes) · 250 estrelas · criado 2026-12-18 · licença Apache-2.0 · HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node.
 - (novo) [dmitrykurash/vhs-productions](https://github.com/dmitrykurash/vhs-productions) · 245 estrelas · criado 2026-12-07 · licença MIT · 69 analogue video filters for the browser (VHS tape, CRT tubes, video-synth instruments, lens, film, transitions) and the editor from vhs.productions. WebGL 2 shaders and React components.
 - (novo) [maobao-ai/banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) · 242 estrelas · criado 2026-12-11 · licença MIT · Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA decomposition & HyperFrames — auto selling-point copy, real 3D depth, zero AI morphing. (Antigravity Agent Skill)
 - (novo) [suoha888/muse-swap](https://github.com/suoha888/muse-swap) · 226 estrelas · criado 2026-12-18 · licença não informada · Video recasting handoffs for Muse · Codex, Claude Code, Antigravity & compatible agents · 中英双语换角 Skill · @SUOHA_AI
@@ -124,9 +129,9 @@ Estrelas não provam segurança: ler o código antes de instalar.
 - (novo) [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) · 352 pontos · 2026-12-25
 - (novo) [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587) · 64 pontos · 2026-12-26
 - (novo) [Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria) · 63 pontos · 2026-12-23
-- (novo) [Anthropic Just Exposed the Whole AI Shitshow [video]](https://www.youtube.com/watch?v=-x8V1sE9WLc) · 53 pontos · 2026-12-21
 - (novo) [Show HN: Vespin – a Slack style workspace for coding agents](https://vespin.dev/) · 16 pontos · 2026-12-20
 - (novo) [Claude Code is killing the Clean Code star](https://news.ycombinator.com/item?id=50957745) · 11 pontos · 2026-12-18
+- (novo) [Hash Algorithm Collision Vulnerabilities on Real-World Files](https://altchan.org/hh/71) · 10 pontos · 2026-12-27
 - (novo) [Kosmic Kidnap – Made in Blender over 4 years](https://b3ta.com/links/1635634) · 8 pontos · 2026-12-22
 - (novo) [Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat](https://github.com/NoyceDev/noyce) · 8 pontos · 2026-12-21
 - (novo) [Hockey game made in Three.js and WebGPU](https://playblueline.pages.dev/) · 7 pontos · 2026-12-29
@@ -139,28 +144,28 @@ Estrelas não provam segurança: ler o código antes de instalar.
 
 | Novo | Rede | Título | Canal | Views | Coment. | Data | Link |
 |---|---|---|---|---|---|---|---|
-| sim | YouTube | Claude Engineering Lead: Stop Using Claude Like It's 2026 | Nate Herk / AI Automation | 564718 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=WAgDpy3XecM |
-| sim | YouTube | How to Make 3D Horror Story Videos with AI (FULL COURSE) / How to Make 3D Horror Story Videos | Tech Unlocked 2.0 | 536426 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=4mRhCIxVL3s |
-| sim | YouTube | How to Make Crazy Video Editing With Opus 5.6 (Claude Motion) | kaye.creatives | 483239 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=exDMmwHpd7Q |
-| sim | YouTube | Claude Opus 5.6 Worked 20 Hours and Built This INSANE 3D Game - Hindi Video | AI Learners India | 454485 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=aFq_xhzT6oI |
+| sim | YouTube | Claude Engineering Lead: Stop Using Claude Like It's 2026 | Nate Herk / AI Automation | 564971 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=WAgDpy3XecM |
+| sim | YouTube | How to Make 3D Horror Story Videos with AI (FULL COURSE) / How to Make 3D Horror Story Videos | Tech Unlocked 2.0 | 536601 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=4mRhCIxVL3s |
+| sim | YouTube | How to Make Crazy Video Editing With Opus 5.6 (Claude Motion) | kaye.creatives | 483802 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=exDMmwHpd7Q |
+| sim | YouTube | I Let Claude Opus 5.6 Build a 3D Game for 20 Hours - Hindi Video | AI Learners India | 454624 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=aFq_xhzT6oI |
 | sim | YouTube | Edited 150 Videos in One Day / Claude AI Video Editing MasterClass 2027 | HBA Services | 355318 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=gRPKnmJwwek |
-| sim | YouTube | I Gave Claude 12 Hours to Build a Game (Here's What It Cost) | Higgsfield AI | 353889 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=ZxOz0cq-Lz4 |
+| sim | YouTube | I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6 | Higgsfield AI | 354109 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=ZxOz0cq-Lz4 |
 | sim | YouTube | People Are Using Claude Opus 5.6 for Wild Things Now | Dubibubi | 347785 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=RI8jiECUzgU |
 | sim | YouTube | 100% FREE AI Video Editing Masterclass (No Subscriptions!) 🔥 | Damini Tripathi | 342366 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=6U1BE2dh3AU |
-| sim | YouTube | Claude Opus 5.6 – 18 More Crazy Things People Are Building | Code With Sahand | 277356 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=aa6wJacGy48 |
-| sim | YouTube | Claude Code's Creator Just Revealed How He ACTUALLY Uses It | Nate Herk / AI Automation | 274929 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=vtI-k9Zt_LI |
+| sim | YouTube | Claude Opus 5.6 – 18 More Crazy Things People Are Building | Code With Sahand | 277368 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=aa6wJacGy48 |
+| sim | YouTube | Claude Code's Creator Just Revealed How He ACTUALLY Uses It | Nate Herk / AI Automation | 274947 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=vtI-k9Zt_LI |
 | sim | YouTube | Google Antigravity Just Built Me an AI Agent Team for Work | Grace Leung | 265723 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=7biuovOF5b8 |
 | sim | YouTube | Claude Opus 5.6 – 20 New Examples That Look Impossible | Code With Sahand | 238564 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=wrbNe7A8GVE |
-| sim | YouTube | This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow | AI LABS | 233173 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=PBkk_NYlM38 |
-| sim | YouTube | How to Make Hyperrealistic 3D Using Claude Opus 5.6 (Full Workflow) | Mr omi | 231156 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=-NKUNYqDOvA |
+| sim | YouTube | This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow | AI LABS | 233200 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=PBkk_NYlM38 |
+| sim | YouTube | How to Make Hyperrealistic 3D Using Claude Opus 5.6 (Full Workflow) | Mr omi | 231194 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=-NKUNYqDOvA |
 | sim | YouTube | Finally I Cracked TOI’s Animation Style with Claude! (Same Exact Look!) | AI Man  | 222963 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=-Kxrmbz_3tQ |
 | sim | YouTube | Make VIRAL 3D "What If" Videos With Claude (Like TOI & Miko) | Saidox AI Flow | 212999 | ? | ~2026-12-28 | https://www.youtube.com/watch?v=fbTZ6a1TbUQ |
 | sim | YouTube | Claude's New Apps are Amazing (Use These 7) | Ben AI | 212182 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=Wpu8ANU-iAY |
+| sim | YouTube | Learn to Find a Job With AI in 20 Minutes (7 Steps, No Coding) | Vaibhav Sisinty | 206048 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=_YRSEH3D9aw |
 | sim | YouTube | Make Any Viral Animated Videos with Claude AI on Mobile (10 Skills) | Rebelvids  | 196358 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=3dbVro5FV8A |
-| sim | YouTube | I'm Giving You 9 Claude Skills To Make Money (Steal Them) | Adrián Sáenz | 182372 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=ulfWiilQ5qQ |
+| sim | YouTube | I'm Giving You 9 Claude Skills To Make Money (Steal Them) | Adrián Sáenz | 182393 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=ulfWiilQ5qQ |
 | sim | YouTube | Copy Any Video Style with Gemini AI in Just 2 Prompts! | Priyanshu Web | 168858 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=LenFvOGlkRQ |
-| sim | YouTube | How To Make AI Cartoon Animation Videos with Seedance 2.6 & Claude | Dan Kieft | 165289 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=gZP1wMuvpfg |
+| sim | YouTube | How To Make AI Cartoon Animation Videos with Seedance 2.6 & Claude | Dan Kieft | 165336 | ? | ~2026-12-24 | https://www.youtube.com/watch?v=gZP1wMuvpfg |
 | sim | YouTube | Claude Opus 5.6 – 18 Crazy New Things People Are Building | Code With Sahand | 164847 | ? | ~2026-12-23 | https://www.youtube.com/watch?v=RY6rR91QyuQ |
-| sim | YouTube | Claude Duet just released a MASSIVE update | Alex Finn | 164158 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=qtJetymEFl4 |
+| sim | YouTube | Claude Duet just released a MASSIVE update | Alex Finn | 164220 | ? | ~2026-12-27 | https://www.youtube.com/watch?v=qtJetymEFl4 |
 | sim | YouTube | Kling 4.5 + Claude = Insane AI Animation (Full Workflow) | Affiliation | 161991 | ? | ~2026-12-26 | https://www.youtube.com/watch?v=IDOdt30rAiQ |
-| sim | YouTube | How to Make 3D Horror Story Videos with AI (FULL COURSE) / How to Make 3D Horror Story AI Videos | Tech Aakash Help | 155883 | ? | ~2026-12-25 | https://www.youtube.com/watch?v=-JvEHq3X8IQ |
