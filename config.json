@@ -1,0 +1,69 @@
+{
+  "dias": 7,
+  "nicho": {
+    "youtube": [
+      "como funciona motor carro animação 3d",
+      "como funciona câmbio carro",
+      "como funciona suspensão carro",
+      "como funciona freio carro",
+      "mecânica automotiva explicada",
+      "how car engine works 3d animation",
+      "car transmission 3d animation",
+      "car suspension how it works 3d",
+      "car brakes how it works 3d animation"
+    ],
+    "tiktok_por_dia": 3,
+    "tiktok_videos_por_busca": 4,
+    "tiktok": [
+      "mecânica automotiva explicada",
+      "motor de carro animação 3d",
+      "câmbio automático como funciona",
+      "suspensão carro como funciona",
+      "freio carro como funciona",
+      "car engine 3d animation",
+      "transmission 3d animation"
+    ],
+    "instagram_resultados_por_link": 5,
+    "instagram_perfis": ["8bitengineering", "comoefeito3d", "aicartech"],
+    "instagram_hashtags_por_dia": 2,
+    "instagram_hashtags": [
+      "mecanicaautomotiva",
+      "3danimation",
+      "carengine",
+      "mecanica",
+      "howitworks",
+      "suspensao",
+      "transmission",
+      "motordecarro",
+      "engineering3d",
+      "brakes",
+      "cambioautomatico"
+    ],
+    "assunto_obrigatorio": "motor(?!cycle)|engine\\b|engines\\b|c[âa]mbio|marcha|embreagem|clutch|gear|transmiss|suspens|amortecedor|shock absorber|frei[oa]|frenos?|brake|\\babs\\b|pist[ãao]|piston|virabrequim|crankshaft|turbo|mec[âa]nic|carburador|injetor|injector|diferencial|differential|radiador|escapamento|exhaust",
+    "assunto_excluido": "avi[ãa]o|aircraft|airplane|\\bjet\\b|rocket|foguete|\\btrem\\b|\\btrain\\b|locomotiv|game engine|search engine|unreal engine|bldc|human|corpo humano|\\bship\\b|navio"
+  },
+  "recomendacoes": {
+    "github": [
+      "claude skill motion",
+      "claude skill video",
+      "claude skill animation",
+      "claude code automation",
+      "motion graphics",
+      "threejs animation",
+      "blender mcp",
+      "remotion video",
+      "hyperframes",
+      "car engine simulation"
+    ],
+    "repositorio_excluido": "aescripts|videocopilot|video-copilot|red-?giant|crack|keygen|activat",
+    "hackernews": ["claude skill", "motion graphics", "three.js", "blender", "claude code automation"],
+    "youtube": [
+      "claude code motion graphics",
+      "claude skills video animation",
+      "claude code automation tutorial",
+      "blender car engine animation tutorial",
+      "motion graphics tutorial ai"
+    ]
+  },
+  "teto_dolar_por_dia": { "instagram": 0.075, "tiktok": 0.065 }
+}
