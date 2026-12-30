@@ -23,8 +23,9 @@
       "car engine 3d animation",
       "transmission 3d animation"
     ],
-    "instagram_resultados_por_link": 5,
-    "instagram_perfis": ["8bitengineering", "comoefeito3d", "aicartech"],
+    "instagram_resultados_por_perfil": 5,
+    "instagram_resultados_por_hashtag": 6,
+    "instagram_perfis": ["8bitengineering", "aicartech"],
     "instagram_hashtags_por_dia": 2,
     "instagram_hashtags": [
       "mecanicaautomotiva",
@@ -66,5 +67,5 @@
     ]
   },
   "parar_com_dolar_no_mes": 4.8,
-  "teto_dolar_por_dia": { "instagram": 0.075, "tiktok": 0.5 }
+  "teto_dolar_por_dia": { "instagram": 0.075, "instagram_hashtags": 0.05, "tiktok": 0.5 }
 }

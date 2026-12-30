@@ -32,7 +32,7 @@ def pedir(url, corpo=None, cabecalhos=None, espera=60):
 
 
 def falhou(fonte, erro):
-    # Nunca a URL: a do YouTube leva a chave e este registro é público.
+    # Este registro é público: nada de chave nem de URL completa.
     motivo = ""
     if hasattr(erro, "read"):
         try:
@@ -54,8 +54,8 @@ def dia(ts):
 
 
 def item(plataforma, titulo, canal, views, comentarios, data, link, **extra):
-    titulo = " ".join((titulo or "").split())[:220]
-    return {"plataforma": plataforma, "titulo": titulo, "canal": canal, "visualizacoes": views,
+    texto = " ".join((titulo or "").split())
+    return {"plataforma": plataforma, "titulo": texto[:220], "_texto": texto, "canal": canal, "visualizacoes": views,
             "comentarios": comentarios, "data": data, "link": link, **extra}
 
 
@@ -103,8 +103,9 @@ def completar_youtube(itens):
     ids = list(alvo)
     for i in range(0, len(ids), 50):
         try:
-            q = urllib.parse.urlencode({"part": "snippet,statistics", "id": ",".join(ids[i:i + 50]), "key": YT_KEY})
-            for v in pedir("https://www.googleapis.com/youtube/v3/videos?" + q)["items"]:
+            q = urllib.parse.urlencode({"part": "snippet,statistics", "id": ",".join(ids[i:i + 50])})
+            for v in pedir("https://www.googleapis.com/youtube/v3/videos?" + q, None,
+                           {"X-Goog-Api-Key": YT_KEY})["items"]:
                 s, a = v["statistics"], alvo[v["id"]]
                 quando = datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
                 a.update(visualizacoes=int(s.get("viewCount", 0)), data=dia(quando.timestamp()),
@@ -138,19 +139,29 @@ def rodizio(lista, n):
     return [lista[(inicio + k) % len(lista)] for k in range(min(n, len(lista)))]
 
 
-def instagram():
-    links = [f"https://www.instagram.com/{p}/" for p in NICHO["instagram_perfis"]]
-    links += [f"https://www.instagram.com/explore/tags/{h}/"
-              for h in rodizio(NICHO["instagram_hashtags"], NICHO["instagram_hashtags_por_dia"])]
-    n = NICHO["instagram_resultados_por_link"]
-    brutos, custo = rodar_apify("apify~instagram-scraper", {
-        "directUrls": links, "resultsType": "reels", "resultsLimit": n,
-        "onlyPostsNewerThan": f"{CFG['dias']} days"}, n * len(links), CFG["teto_dolar_por_dia"]["instagram"])
+def itens_instagram(brutos):
     return [item("Instagram", d.get("caption"), d.get("ownerUsername"),
                  d.get("videoPlayCount") or d.get("videoViewCount"), d.get("commentsCount"),
-                 dia(datetime.fromisoformat(d["timestamp"].replace("Z", "+00:00")).timestamp())
-                 if d.get("timestamp") else None, d["url"], curtidas=d.get("likesCount"))
-            for d in brutos if d.get("url") and not d.get("error")], custo
+                 dia(datetime.fromisoformat(d["timestamp"].replace("Z", "+00:00")).timestamp()),
+                 d["url"], curtidas=d.get("likesCount"))
+            for d in brutos if d.get("url") and d.get("timestamp")]
+
+
+def instagram():
+    perfis, n = NICHO["instagram_perfis"], NICHO["instagram_resultados_por_perfil"]
+    brutos, custo = rodar_apify("apify~instagram-scraper", {
+        "directUrls": [f"https://www.instagram.com/{p}/" for p in perfis], "resultsType": "reels", "resultsLimit": n,
+        "onlyPostsNewerThan": f"{CFG['dias']} days"}, n * len(perfis), CFG["teto_dolar_por_dia"]["instagram"])
+    return itens_instagram(brutos), custo
+
+
+def instagram_hashtags():
+    # O ator dos perfis devolve hashtag vazia; este é o próprio para isso. "posts" = publicações em alta.
+    tags, n = rodizio(NICHO["instagram_hashtags"], NICHO["instagram_hashtags_por_dia"]), NICHO["instagram_resultados_por_hashtag"]
+    brutos, custo = rodar_apify("apify~instagram-hashtag-scraper", {
+        "hashtags": tags, "resultsType": "posts", "resultsLimit": n}, n * len(tags),
+        CFG["teto_dolar_por_dia"]["instagram_hashtags"])
+    return itens_instagram(brutos), custo
 
 
 def tiktok():
@@ -210,7 +221,8 @@ def unicos(itens):
 
 
 def do_assunto(i):
-    return (re.search(NICHO["assunto_obrigatorio"], i["titulo"], re.I)
+    # A legenda inteira conta: no Instagram o assunto costuma vir depois do gancho.
+    return (re.search(NICHO["assunto_obrigatorio"], i["_texto"], re.I)
             and not re.search(NICHO["assunto_excluido"], i["titulo"], re.I))
 
 
@@ -256,7 +268,7 @@ def principal():
         return
     DADOS.mkdir(exist_ok=True)
     custo, nicho = 0, youtube(NICHO["youtube"])
-    for nome, coletar in (("Instagram", instagram), ("TikTok", tiktok)):
+    for nome, coletar in (("Instagram perfis", instagram), ("Instagram hashtags", instagram_hashtags), ("TikTok", tiktok)):
         if not APIFY:
             avisos.append(f"{nome} não coletado: falta o segredo APIFY_TOKEN")
             continue
@@ -267,6 +279,9 @@ def principal():
                 continue
             achados, gasto = coletar()
             nicho += achados
+            uteis = [i for i in achados if do_assunto(i) and i["data"] and i["data"] >= LIMITE]
+            print(f"{nome}: {len(achados)} recebidos, {len(uteis)} no assunto e no prazo, US$ {gasto:.4f}")
+            print("  datas:", sorted(i["data"] or "?" for i in achados))
             custo += gasto
             if not achados:
                 avisos.append(f"{nome}: nenhum resultado hoje")
@@ -287,6 +302,8 @@ def principal():
     if not nicho and not repos:
         sys.exit("Nenhuma fonte respondeu: " + "; ".join(avisos))
     marcar_novos(nicho, videos, repos, conversas)
+    for i in nicho + videos:
+        i.pop("_texto", None)
     r = {"data": HOJE, "gerado_em": AGORA.isoformat(timespec="minutes"), "custo_apify_usd": round(custo, 4),
          "avisos": avisos, "nicho_mecanica": nicho,
          "recomendacoes": {"repositorios": repos, "conversas": conversas, "videos": videos}}
